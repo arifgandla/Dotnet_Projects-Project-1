@@ -7,4 +7,10 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="10.0.16" />
+    <ProjectReference Include="..\ArifManagement.Data\ArifManagement.Data.csproj" />
+    <ProjectReference Include="..\ArifManagement.Model\ArifManagement.Model.csproj" />
+  </ItemGroup>
+
 </Project>
