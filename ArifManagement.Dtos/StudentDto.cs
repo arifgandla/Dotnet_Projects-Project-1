@@ -1,9 +1,9 @@
 ﻿namespace ArifManagement.Dtos;
-public class StudentDto 
+
+public sealed class StudentDto
 {
-public int Id { get; set; }
-public string Name { get; set; } = string.Empty;
-public int Age { get; set; }
-public string Email { get; set; } = string.Empty;
-public string PasswordHash { get; set; } = string.Empty; // store hashed, never plain text
+    public int Id { get; init; }
+    public string Name { get; init; } = string.Empty;
+    public int Age { get; init; }
+    public string Email { get; init; } = string.Empty;
 }
