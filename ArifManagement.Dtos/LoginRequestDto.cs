@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace ArifManagement.Dtos;
 
-public sealed class LoginRequest
+public sealed class LoginRequestDto 
 {
     [Required, EmailAddress, StringLength(254)]
     public string Email { get; set; } = string.Empty;
