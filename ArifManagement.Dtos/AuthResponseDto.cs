@@ -1,6 +1,6 @@
 namespace ArifManagement.Dtos;
 
-public sealed class AuthResponse
+public sealed class AuthResponseDto 
 {
     public string AccessToken { get; init; } = string.Empty;
     public DateTime ExpiresAtUtc { get; init; }

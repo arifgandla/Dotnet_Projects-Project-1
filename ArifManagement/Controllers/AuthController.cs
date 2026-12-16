@@ -11,8 +11,8 @@ namespace ArifManagement.Api.Controllers;
 public sealed class AuthController(IAuthService authService) : ControllerBase
 {
     [HttpPost("register")]
-    public async Task<ActionResult<AuthResponse>> Register(
-        RegisterRequest request,
+    public async Task<ActionResult<AuthResponseDto>> Register(
+        RegisterRequestdto request,
         CancellationToken cancellationToken)
     {
         var response = await authService.RegisterAsync(request, cancellationToken);
@@ -22,8 +22,8 @@ public sealed class AuthController(IAuthService authService) : ControllerBase
     }
 
     [HttpPost("login")]
-    public async Task<ActionResult<AuthResponse>> Login(
-        LoginRequest request,
+    public async Task<ActionResult<AuthResponseDto>> Login(
+        LoginRequestDto request,
         CancellationToken cancellationToken)
     {
         var response = await authService.LoginAsync(request, cancellationToken);

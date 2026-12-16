@@ -2,7 +2,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace ArifManagement.Dtos;
 
-public sealed class RegisterRequest
+public sealed class RegisterRequestdto
 {
     [Required, StringLength(100, MinimumLength = 2)]
     public string Name { get; set; } = string.Empty;

@@ -10,7 +10,7 @@ public sealed class AuthService(
     IPasswordHasher<Student> passwordHasher,
     ITokenService tokenService) : IAuthService
 {
-    public async Task<AuthResponse?> RegisterAsync(RegisterRequest request, CancellationToken cancellationToken)
+    public async Task<AuthResponseDto?> RegisterAsync(RegisterRequestdto request, CancellationToken cancellationToken)
     {
         var email = StudentService.NormalizeEmail(request.Email);
         if (await students.EmailExistsAsync(email, null, cancellationToken))
@@ -29,7 +29,7 @@ public sealed class AuthService(
         return CreateResponse(student);
     }
 
-    public async Task<AuthResponse?> LoginAsync(LoginRequest request, CancellationToken cancellationToken)
+    public async Task<AuthResponseDto?> LoginAsync(LoginRequestDto request, CancellationToken cancellationToken)
     {
         var email = StudentService.NormalizeEmail(request.Email);
         var student = await students.GetByEmailAsync(email, cancellationToken);
@@ -41,10 +41,10 @@ public sealed class AuthService(
         return CreateResponse(student);
     }
 
-    private AuthResponse CreateResponse(Student student)
+    private AuthResponseDto CreateResponse(Student student)
     {
         var (token, expiresAtUtc) = tokenService.CreateToken(student);
-        return new AuthResponse
+        return new AuthResponseDto
         {
             AccessToken = token,
             ExpiresAtUtc = expiresAtUtc,
