@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ArifManagementSolution": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

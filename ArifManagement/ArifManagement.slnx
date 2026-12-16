@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="../ArifManagement.Data/ArifManagement.Data.csproj" Id="15a04d25-eafc-4e47-90c6-8bd6b629aeba" />
+  <Project Path="../ArifManagement.Dtos/ArifManagement.Dtos.csproj" Id="039bf1cd-72df-4628-99ff-25ee57b5adee" />
+  <Project Path="../ArifManagement.Model/ArifManagement.Model.csproj" Id="3e5a2bdd-31af-424f-b731-2c7d3ebc7639" />
+  <Project Path="../ArifManagement.Repositories/ArifManagement.Repositories.csproj" Id="e5450e85-64f5-4c7f-8817-154d196ff144" />
+  <Project Path="../ArifMangement.Services/ArifMangement.Services.csproj" Id="b3686df3-0e39-4a16-902f-0a9c2a09a7bb" />
+  <Project Path="ArifManagement.Api.csproj" />
+</Solution>
